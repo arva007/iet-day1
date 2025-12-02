@@ -1,0 +1,31 @@
+h3
+{
+    background-color: blueviolet;
+    color: orangered;
+    border: 3px solid blue;
+}
+table, th, td
+{
+    border: 3px;
+    border-style: solid;
+    border-color: chartreuse;
+
+}
+table
+{
+    border: 3px solid blueviolet;
+    border-collapse: collapse;
+}
+.itbody
+{
+    background-color: rgb(117, 117, 38);
+    border:4px solid orange;
+    margin: 50px 100px;
+    padding: 60px;
+}
+img
+{
+    width:400px;
+    height:200px;
+    .center;;
+}
